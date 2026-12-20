@@ -18,7 +18,7 @@ A simple, beginner-friendly **Student Record Management System** built with:
 - 📱 Responsive, clean UI
 - 🧭 Simple navigation bar
 
-## Project Structure
+# Project Structure
 
 ```
 Student_Record_Management/
